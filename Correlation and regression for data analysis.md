@@ -87,5 +87,5 @@ plt.show()
 
 
 # Result
- We Successful Got the output
+ Thus we successfully executed the program for correlation and regression for data analysis.
  
